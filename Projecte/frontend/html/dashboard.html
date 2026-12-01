@@ -113,7 +113,7 @@
                 <div class="field">
                   <label for="fecha">Dia</label>
                   <div class="input-wrap">
-                    <input type="date" id="fecha" name="fecha" required aria-describedby="fecha-error">
+                    <input class="form-control" type="date" id="fecha" name="fecha" required aria-describedby="fecha-error">
                   </div>
                   <p class="field-error" id="fecha-error" aria-live="polite"></p>
                 </div>
@@ -121,7 +121,7 @@
                 <div class="field">
                   <label for="bloque">Franja horària</label>
                   <div class="input-wrap">
-                    <select id="bloque" name="bloque" required aria-describedby="bloque-error">
+                    <select class="form-select" id="bloque" name="bloque" required aria-describedby="bloque-error">
                       <option value="">Selecciona una franja</option>
                       <option value="BLOQUE_1">Matí · 08:00 - 11:00</option>
                       <option value="BLOQUE_2">Matí · 11:30 - 14:00</option>
@@ -226,7 +226,7 @@
             </div>
 
             <div class="admin-table-wrap table-responsive" id="reservations-table-wrap" hidden>
-              <table>
+              <table class="table table-hover align-middle mb-0">
                 <thead>
                   <tr>
                     <th>Dia</th>
