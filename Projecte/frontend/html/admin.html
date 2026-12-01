@@ -122,7 +122,7 @@
             </div>
 
             <div class="admin-table-wrap table-responsive" id="users-table-wrap" hidden>
-              <table>
+              <table class="table table-hover align-middle mb-0">
                 <thead>
                   <tr>
                     <th>Usuari</th>
@@ -178,7 +178,7 @@
             </div>
 
             <div class="admin-table-wrap table-responsive" id="chargers-table-wrap" hidden>
-              <table>
+              <table class="table table-hover align-middle mb-0">
                 <thead>
                   <tr>
                     <th>Carregador</th>
@@ -229,7 +229,7 @@
               <div class="field">
                 <label for="turnos-semana">Setmana a generar</label>
                 <div class="input-wrap">
-                  <input type="date" id="turnos-semana" required>
+                  <input class="form-control" type="date" id="turnos-semana" required>
                 </div>
                 <p class="turnos-hint">Indica qualsevol dia: es generaran de dilluns a divendres.</p>
               </div>
@@ -247,7 +247,7 @@
             </div>
 
             <div class="admin-table-wrap table-responsive" id="admin-reservations-table-wrap" hidden>
-              <table>
+              <table class="table table-hover align-middle mb-0">
                 <thead>
                   <tr>
                     <th>Usuari</th>
@@ -298,7 +298,7 @@
             </div>
 
             <div class="admin-table-wrap table-responsive" id="history-table-wrap" hidden>
-              <table>
+              <table class="table table-hover align-middle mb-0">
                 <thead>
                   <tr>
                     <th>Usuari</th>
@@ -366,7 +366,7 @@
         <div class="field">
           <label for="user-nombre">Nom</label>
           <div class="input-wrap">
-            <input type="text" id="user-nombre" name="nombre" autocomplete="given-name" required aria-describedby="user-nombre-error">
+            <input class="form-control" type="text" id="user-nombre" name="nombre" autocomplete="given-name" required aria-describedby="user-nombre-error">
           </div>
           <p class="field-error" id="user-nombre-error" aria-live="polite"></p>
         </div>
@@ -374,7 +374,7 @@
         <div class="field">
           <label for="user-apellidos">Cognoms</label>
           <div class="input-wrap">
-            <input type="text" id="user-apellidos" name="apellidos" autocomplete="family-name" required aria-describedby="user-apellidos-error">
+            <input class="form-control" type="text" id="user-apellidos" name="apellidos" autocomplete="family-name" required aria-describedby="user-apellidos-error">
           </div>
           <p class="field-error" id="user-apellidos-error" aria-live="polite"></p>
         </div>
@@ -384,7 +384,7 @@
         <div class="field">
           <label for="user-email">Correu electrònic</label>
           <div class="input-wrap">
-            <input type="email" id="user-email" name="email" autocomplete="email" required aria-describedby="user-email-error">
+            <input class="form-control" type="email" id="user-email" name="email" autocomplete="email" required aria-describedby="user-email-error">
           </div>
           <p class="field-error" id="user-email-error" aria-live="polite"></p>
         </div>
@@ -392,7 +392,7 @@
         <div class="field">
           <label for="user-password">Contrasenya</label>
           <div class="input-wrap">
-            <input type="password" id="user-password" name="password" autocomplete="new-password" required aria-describedby="user-password-error">
+            <input class="form-control" type="password" id="user-password" name="password" autocomplete="new-password" required aria-describedby="user-password-error">
           </div>
           <p class="field-error" id="user-password-error" aria-live="polite"></p>
         </div>
@@ -402,7 +402,7 @@
         <div class="field">
           <label for="user-tipo">Tipus d'usuari</label>
           <div class="input-wrap">
-            <select id="user-tipo" name="tipo" required aria-describedby="user-tipo-error">
+            <select class="form-select" id="user-tipo" name="tipo" required aria-describedby="user-tipo-error">
               <option value="">Selecciona una opció</option>
               <option value="alumno">Alumne/a</option>
               <option value="profesor">Professor/a</option>
@@ -414,7 +414,7 @@
         <div class="field" id="user-nia-field" hidden>
           <label for="user-nia">NIA</label>
           <div class="input-wrap">
-            <input type="text" id="user-nia" name="nia_profesor" inputmode="numeric" maxlength="8" aria-describedby="user-nia-error">
+            <input class="form-control" type="text" id="user-nia" name="nia_profesor" inputmode="numeric" maxlength="8" aria-describedby="user-nia-error">
           </div>
           <p class="field-error" id="user-nia-error" aria-live="polite"></p>
         </div>
@@ -424,7 +424,7 @@
         <div class="field">
           <label for="user-matricula">Matrícula</label>
           <div class="input-wrap">
-            <input type="text" id="user-matricula" name="matricula" maxlength="7" required aria-describedby="user-matricula-error">
+            <input class="form-control" type="text" id="user-matricula" name="matricula" maxlength="7" required aria-describedby="user-matricula-error">
           </div>
           <p class="field-error" id="user-matricula-error" aria-live="polite"></p>
         </div>
@@ -432,7 +432,7 @@
         <div class="field">
           <label for="user-modelo">Model del cotxe</label>
           <div class="input-wrap">
-            <input type="text" id="user-modelo" name="modelo_coche" required aria-describedby="user-modelo-error">
+            <input class="form-control" type="text" id="user-modelo" name="modelo_coche" required aria-describedby="user-modelo-error">
           </div>
           <p class="field-error" id="user-modelo-error" aria-live="polite"></p>
         </div>
@@ -463,7 +463,7 @@
         <div class="field">
           <label for="charger-numero">Número</label>
           <div class="input-wrap">
-            <input type="number" id="charger-numero" name="numero" min="1" step="1" required aria-describedby="charger-numero-error">
+            <input class="form-control" type="number" id="charger-numero" name="numero" min="1" step="1" required aria-describedby="charger-numero-error">
           </div>
           <p class="field-error" id="charger-numero-error" aria-live="polite"></p>
         </div>
@@ -471,7 +471,7 @@
         <div class="field">
           <label for="charger-grupo">Grup</label>
           <div class="input-wrap">
-            <select id="charger-grupo" name="tipo_grupo" required aria-describedby="charger-grupo-error">
+            <select class="form-select" id="charger-grupo" name="tipo_grupo" required aria-describedby="charger-grupo-error">
               <option value="alumnos">Alumnes</option>
               <option value="profesores">Professors</option>
             </select>
@@ -484,7 +484,7 @@
         <div class="field">
           <label for="charger-conector">Connector</label>
           <div class="input-wrap">
-            <input type="text" id="charger-conector" name="conector" value="Type 2" required aria-describedby="charger-conector-error">
+            <input class="form-control" type="text" id="charger-conector" name="conector" value="Type 2" required aria-describedby="charger-conector-error">
           </div>
           <p class="field-error" id="charger-conector-error" aria-live="polite"></p>
         </div>
@@ -492,7 +492,7 @@
         <div class="field">
           <label for="charger-kw">Potència (kW)</label>
           <div class="input-wrap">
-            <input type="number" id="charger-kw" name="kw" min="0.1" step="0.1" value="22" required aria-describedby="charger-kw-error">
+            <input class="form-control" type="number" id="charger-kw" name="kw" min="0.1" step="0.1" value="22" required aria-describedby="charger-kw-error">
           </div>
           <p class="field-error" id="charger-kw-error" aria-live="polite"></p>
         </div>
@@ -502,7 +502,7 @@
         <div class="field">
           <label for="charger-tiempo">Temps estimat (min)</label>
           <div class="input-wrap">
-            <input type="number" id="charger-tiempo" name="tiempo_estimado_fijo" min="1" step="1" value="180" required aria-describedby="charger-tiempo-error">
+            <input class="form-control" type="number" id="charger-tiempo" name="tiempo_estimado_fijo" min="1" step="1" value="180" required aria-describedby="charger-tiempo-error">
           </div>
           <p class="field-error" id="charger-tiempo-error" aria-live="polite"></p>
         </div>
@@ -510,7 +510,7 @@
         <div class="field">
           <label for="charger-descripcion">Descripció</label>
           <div class="input-wrap">
-            <input type="text" id="charger-descripcion" name="descripcion" placeholder="Carregador alumnes 3" aria-describedby="charger-descripcion-error">
+            <input class="form-control" type="text" id="charger-descripcion" name="descripcion" placeholder="Carregador alumnes 3" aria-describedby="charger-descripcion-error">
           </div>
           <p class="field-error" id="charger-descripcion-error" aria-live="polite"></p>
         </div>
