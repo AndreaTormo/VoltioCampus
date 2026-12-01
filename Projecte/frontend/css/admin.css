@@ -1427,3 +1427,79 @@ dialog.modal form {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* ============================================================
+   Bootstrap 5.3 · adaptació progressiva VoltioCampus
+   Bootstrap aporta utilitats i components; aquestes regles
+   mantenen la identitat visual i els estats del tema existent.
+   ============================================================ */
+.admin-table-wrap {
+  max-width: 100%;
+  overscroll-behavior-x: contain;
+}
+
+.admin-table-wrap > table {
+  min-width: 680px;
+  margin-bottom: 0;
+  color: var(--ink);
+  vertical-align: middle;
+}
+
+.admin-table-wrap th,
+.admin-table-wrap td {
+  white-space: nowrap;
+}
+
+.admin-table-wrap td:first-child {
+  min-width: 170px;
+}
+
+.admin-table-wrap .table > :not(caption) > * > * {
+  background-color: transparent;
+  color: inherit;
+  border-bottom-color: var(--line);
+}
+
+.input-wrap .form-control,
+.input-wrap .form-select {
+  min-width: 0;
+  border-color: var(--line);
+  border-radius: 11px;
+  background-color: var(--surface);
+  color: var(--ink);
+  box-shadow: none;
+}
+
+.input-wrap .form-control:focus,
+.input-wrap .form-select:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(8, 127, 114, .1);
+}
+
+html[data-theme="dark"] .input-wrap .form-control,
+html[data-theme="dark"] .input-wrap .form-select {
+  color-scheme: dark;
+}
+
+@media (max-width: 560px) {
+  /* Les columnes continuen accessibles amb desplaçament horitzontal. */
+  .admin-table-wrap th:nth-child(3),
+  .admin-table-wrap td:nth-child(3),
+  .admin-table-wrap th:nth-child(4),
+  .admin-table-wrap td:nth-child(4) {
+    display: table-cell;
+  }
+
+  .admin-table-wrap > table {
+    min-width: 720px;
+  }
+
+  .admin-section {
+    min-width: 0;
+  }
+
+  .section-heading {
+    flex-wrap: wrap;
+  }
+}
